@@ -29,22 +29,22 @@
   "author": "Jiten Bansal <hello@bansal.io>",
   "license": "MIT",
   "dependencies": {
-    "@hono/node-server": "^1.19.9",
-    "defu": "^6.1.4",
-    "dotenv": "^17.3.1",
-    "evlog": "^2.0.0",
-    "hono": "^4.12.0",
+    "@hono/node-server": "^2.0.4",
+    "defu": "^6.1.7",
+    "dotenv": "^17.4.2",
+    "evlog": "^2.18.1",
+    "hono": "^4.12.23",
     "sharp": "^0.34.5",
-    "ufo": "^1.6.3"
+    "ufo": "^1.6.4"
   },
   "devDependencies": {
-    "@cloudflare/containers": "^0.1.0",
-    "@types/node": "^25.3.0",
-    "tsx": "^4.21.0",
-    "typescript": "^5.9.3",
-    "vite": "^7.3.1",
-    "vitest": "^4.0.18",
-    "wrangler": "^4.0.0"
+    "@cloudflare/containers": "^0.3.4",
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7",
+    "wrangler": "^4.94.0"
   },
   "engines": {
     "node": ">=22.0.0"
