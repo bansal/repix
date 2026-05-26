@@ -1,6 +1,6 @@
 {
   "name": "repix",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Repix - Image transformation service",
   "main": "dist/index.js",
   "type": "module",
