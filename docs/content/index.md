@@ -33,18 +33,6 @@ Self-hosted image transformation service. Resize, crop, and convert images on-th
   ---
   View on GitHub
   :::
-
-  :::u-button
-  ---
-  color: neutral
-  icon: simple-icons-railway
-  size: xl
-  to: https://railway.com/deploy/repix?referralCode=14VXYW&utm_medium=integration&utm_source=template&utm_campaign=generic
-  variant: outline
-  target: _blank
-  ---
-  Deploy on Railway
-  :::
 ::
 
 ::u-page-section
@@ -120,9 +108,6 @@ Features
 ::
 
 ::u-page-section
----
-orientation: horizontal
----
 #title
 Default Presets
 
@@ -142,9 +127,6 @@ General-purpose presets with incremental sizes for various use cases—icons, th
 ::
 
 ::u-page-section
----
-orientation: horizontal
----
 
 #title
 FAQ
