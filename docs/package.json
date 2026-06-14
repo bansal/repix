@@ -1,16 +1,19 @@
 {
   "name": "repix-docs",
-  "packageManager": "npm@11.15.0",
+  "packageManager": "npm@11.17.0",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build"
   },
   "dependencies": {
-    "docus": "latest",
-    "better-sqlite3": "^12.10.0",
-    "nuxt": "^4.4.6"
+    "better-sqlite3": "^12.10.1",
+    "docus": "^5.12.1",
+    "nuxt": "^4.4.8"
   },
   "optionalDependencies": {
-    "@oxc-parser/binding-linux-x64-gnu": "0.133.0"
+    "@oxc-parser/binding-linux-x64-gnu": "0.135.0"
+  },
+  "overrides": {
+    "esbuild": "0.28.1"
   }
 }
