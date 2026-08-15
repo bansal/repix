@@ -1,3 +1,5 @@
+
+
 # Repix
 
 Self-hosted image transformation service. Resize, crop, and convert images on-the-fly via URL. Built with TypeScript, Hono, and Sharp.
@@ -29,6 +31,8 @@ npm run dev
 ```
 
 Server runs at http://localhost:3210
+
+**Health check:** `http://localhost:3210/health`
 
 **Docker:**
 
